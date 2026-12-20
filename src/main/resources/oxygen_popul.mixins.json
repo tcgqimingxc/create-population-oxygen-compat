@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "dev.oxygenpopul.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ThrusterBlockEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
+

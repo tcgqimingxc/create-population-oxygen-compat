@@ -1,0 +1,48 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "GPL-3.0-or-later"
+
+[[mods]]
+modId = "oxygen_popul"
+version = "1.0.0"
+displayName = "Oxygen Popul"
+authors = "oxygen-popul"
+description = '''Makes Mekanism liquid oxygen usable as Create Propulsion: Simulated oxidizer, alongside the original oxidizer.'''
+
+[[mixins]]
+config = "oxygen_popul.mixins.json"
+
+[[dependencies.oxygen_popul]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.228,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.oxygen_popul]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.oxygen_popul]]
+modId = "createpropulsion"
+type = "required"
+versionRange = "[1.1.5,2.3)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.oxygen_popul]]
+modId = "create"
+type = "required"
+versionRange = "[6.0.6,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.oxygen_popul]]
+modId = "mekanism"
+type = "required"
+versionRange = "*"
+ordering = "AFTER"
+side = "BOTH"
